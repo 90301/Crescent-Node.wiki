@@ -6,5 +6,6 @@
 
 ## Facebook Chat API
 
+https://github.com/Schmavery/facebook-chat-api
 
 ## Sockets
